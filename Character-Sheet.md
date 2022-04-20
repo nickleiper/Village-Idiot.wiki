@@ -1,0 +1,1 @@
+The character sheet can be broken down into three sections.
